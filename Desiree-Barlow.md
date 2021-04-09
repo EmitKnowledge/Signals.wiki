@@ -71,3 +71,24 @@ public class MyClass
 }
 ```
 
+### Configuration
+
+We configure the logging aspect by using an instance of ```Signals.Aspects.Logging.Configurations.ILoggingConfiguration``` which we pass in the ```ApplicationBootstrapConfiguration``` instance (web or background) at startup.
+
+### Properties explanation
+
+### ConsoleLoggingConfiguration
+* ```MessageTemplate```: Log message template. Default ```"${longdate} ${logger} ${message}${exception:format=ToString}"```
+
+### DatabaseLoggingConfiguration
+* ```Host```: Ip address or host name of the database
+* ```Database```: Database name
+* ```TableName```: Logs table name
+* ```Username```: Database username
+* ```Password```: Database password
+* ```DataProvider```: Database driver type. Default DataProvider.SqlClient
+
+### FileLoggingConfiguration
+* ```MessageTemplate```: Log message template. Default ```"${longdate} ${logger} ${message}${exception:format=ToString}"```
+* ```MaxArchiveFiles```: Number of maxinum days and number of files to be retained. Default 90
+* ```LogFileDirectory```: Path to log files. Default ```"${basedir}"```
