@@ -21,3 +21,17 @@ Signals' purpose is to fill the gap in this problem. When starting a project, yo
 
 Marjan Nikolovski
 CEO, Emit Knowledge
+
+## Current implementation notes
+
+The original concept above is still the way to think about Signals: model the work as explicit processes, then let the framework provide the common application aspects around those processes.
+
+This wiki has been updated against the current repository implementation. Most projects currently target `net10.0` and declare package version `4.0.0`. The documentation focuses on how to use and maintain the implemented framework pieces without describing providers or features that are not present in the codebase.
+
+Useful starting points:
+
+- [Processes](1.-Processes): business, API, distributed, and recurring process flow.
+- [Aspects](2.-Aspects): DI, configuration, logging, auditing, caching, localization, storage, communication channels, auth, security, scheduling, error handling, and benchmarking.
+- [Hosting](3.-Hosting): web and background bootstrap, web execution, custom content handlers, local setup, and deployment notes.
+- [Testing](4.-Testing): current test projects and known restore/build limitations.
+- [Architecture and solution structure](5.-Architecture-and-solution-structure): current repository layout, packages, execution flow, and build pipeline.
