@@ -30,8 +30,10 @@ This wiki has been updated against the current repository implementation. Most p
 
 Useful starting points:
 
-- [Processes](1.-Processes): business, API, distributed, and recurring process flow.
+- [Processes](1.-Processes): business, API, distributed, recurring process flow, and guards.
 - [Aspects](2.-Aspects): DI, configuration, logging, auditing, caching, localization, storage, communication channels, auth, security, scheduling, error handling, and benchmarking.
 - [Hosting](3.-Hosting): web and background bootstrap, web execution, custom content handlers, local setup, and deployment notes.
 - [Testing](4.-Testing): current test projects and known restore/build limitations.
 - [Architecture and solution structure](5.-Architecture-and-solution-structure): current repository layout, packages, execution flow, and build pipeline.
+- [Configuration reference and examples](6.-Configuration-reference-and-examples): required configuration documents, bootstrap options, provider settings, and web/background examples.
+- [Import and export extensions](7.-Import-and-export-extensions): CSV, Excel, PDF export processes and Excel import processes.
